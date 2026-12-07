@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment secrets (protects all subdirectories)
+.env
+.env.local
+.env.*.local
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

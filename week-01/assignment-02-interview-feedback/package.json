@@ -1,0 +1,19 @@
+{
+  "name": "assignment-02-interview-feedback",
+  "version": "1.0.0",
+  "description": "AI Interview Feedback System using LangChain ChatGoogle and Express",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "langchain": "^1.6.10",
+    "zod": "^3.23.8"
+  }
+}
